@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "大模型为什么能稳定输出 JSON？答案藏在每一步的 Token 约束里"
+title: "大模型总把 JSON 写错？别再只靠 Prompt 了"
 categories: [ AI 原理 ]
-tags: [ 结构化输出, JSON Schema, Constrained Decoding, vLLM, XGrammar ]
-description: "大模型为什么能稳定返回 JSON？本文从 Prompt、JSON Mode、JSON Schema 一路讲到 Constrained Decoding，拆解每一步如何把概率文本约束成程序可用的结构，并给出 vLLM + Qwen 的落地示例。"
-status: 写作中
+tags: [ 结构化输出, JSON Schema, Constrained Decoding ]
+description: "明明在 Prompt 里反复强调格式，大模型还是会漏字段、改类型，甚至输出非法 JSON。想让它稳定返回程序可用的数据，光靠提示词还不够。这篇从 JSON Mode、JSON Schema 一路讲到 Constrained Decoding，看看如何在生成的每一步限制 Token，让大模型不再随意输出。"
+image: /assets/img/posts/llm-structured-outputs-cover.png
+status: 已完成
 ---
 
 在开发大模型应用时，我们经常会遇到这样一种需求：希望模型从用户输入中提取信息，再按照固定的数据结构返回结果，方便后续程序直接使用。

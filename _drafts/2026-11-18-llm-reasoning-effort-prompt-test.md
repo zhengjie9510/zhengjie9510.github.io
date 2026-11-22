@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "大模型想太久怎么办？用 reasoning_effort 和提示词控制思考强度"
+title: "推理模型思考太久怎么办？除了调整思考强度，还能怎么做？"
 categories: [ AI 开发 ]
 tags: [ LLM, 推理模型, reasoning_effort, Prompt, Qwen ]
-description: "通过 Qwen3.8-27B 实测 reasoning_effort 与自定义提示词如何影响模型的思考长度和响应延迟。"
-status: 写作中
+description: "推理模型思考时间太长，除了调整思考强度，还有什么办法？本文基于 Qwen3.8-27B 的 90 次测试，对比不同思考强度与额外提示词的组合，看看一句“不要过度思考”能否进一步缩短等待时间，以及实际使用时需要注意什么。"
+image: /assets/img/posts/llm-reasoning-effort-prompt-test-cover.png
+status: 已完成
 ---
 
 接入推理模型后，一个常见的问题是：答案还没出来，模型已经思考了几十秒。

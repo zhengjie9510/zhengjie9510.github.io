@@ -1,12 +1,13 @@
 ---
 layout: post
-title: "模型量化是什么？从 FP32 到 INT8，少存了什么？"
-description: "同样是 10 亿个权重，为什么从 FP32 换成 INT8，就能从约 4 GB 缩到约 1 GB？从 0.3 如何变成整数 38 说起，聊聊量化怎么省空间、误差从哪来，以及 PTQ 和 QAT 有什么区别。"
-categories: [AI 原理]
-tags: [模型量化, INT8, 模型压缩, 模型部署]
+title: "模型量化到底是什么？为什么能让大模型变小？"
+description: "模型量化为什么能让大模型占用更少的空间？它究竟改变了什么，又会不会影响模型效果？这篇文章从 FP32 到 INT8，带你理解模型量化的基本原理，以及它在实际部署中的作用。"
+categories: [ AI 原理 ]
+tags: [ 模型量化, INT8, 模型压缩, 模型部署 ]
 image: /assets/img/posts/model-quantization-explained-cover.png
 math: true
 toc: true
+status: 已完成
 ---
 
 模型越来越大，效果越来越好，但也越来越“吃”显存。
