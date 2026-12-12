@@ -30,7 +30,7 @@ Codex 的 Credits 消耗主要和三类 Token 有关：
 
 按 Standard 模式的费率计算，结果如下。表格前三项是**每 100 万 Token 对应的 Credits 费率**，最后一列是按上述用量算出的总消耗。
 
-![Sol、Terra、Luna 新旧模型的 Credits 消耗对比](assets/img/posts/codex-model-cost-wechat-comparison.png)
+![Sol、Terra、Luna 新旧模型的 Credits 消耗对比](../assets/img/posts/codex-model-cost-wechat-comparison.png)
 
 | 模型                  | 普通输入费率 | 缓存输入费率 | 输出费率 | 算例总计（Credits） |
 |:----------------------|-------------:|-------------:|---------:|--------------------:|
@@ -75,7 +75,7 @@ Terra 和 Luna 也有类似的情况：
 
 再复杂一些，涉及多个服务、需要沿调用链逐层排查问题时，再考虑 **Astra**。
 
-![Codex 模型与常见开发任务的选择示意](assets/img/posts/codex-model-cost-wechat-selection.png)
+![Codex 模型与常见开发任务的选择示意](../assets/img/posts/codex-model-cost-wechat-selection.png)
 
 | 手头的任务                       | 可以先试          |
 |:---------------------------------|:------------------|
